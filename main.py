@@ -3,6 +3,7 @@
 
 Writes one single sentence - the line an AI agent puts in its secret
 diary about its human boss - to /output/entry.txt.
+The line is written verbatim; the program only validates its length.
 """
 import os
 
